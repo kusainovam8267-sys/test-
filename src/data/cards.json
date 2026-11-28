@@ -1,0 +1,886 @@
+{
+  "categories": [
+    {
+      "id": "animals",
+      "emoji": "🐾",
+      "color": "#FFE3C2",
+      "title": {
+        "ru": "Животные",
+        "kk": "Жануарлар",
+        "en": "Animals"
+      }
+    },
+    {
+      "id": "plants",
+      "emoji": "🌱",
+      "color": "#D9F2D0",
+      "title": {
+        "ru": "Растения",
+        "kk": "Өсімдіктер",
+        "en": "Plants"
+      }
+    },
+    {
+      "id": "transport",
+      "emoji": "🚗",
+      "color": "#D6E8FF",
+      "title": {
+        "ru": "Транспорт",
+        "kk": "Көлік",
+        "en": "Transport"
+      }
+    },
+    {
+      "id": "nature",
+      "emoji": "🌤️",
+      "color": "#E8DEFF",
+      "title": {
+        "ru": "Природа и погода",
+        "kk": "Табиғат пен ауа райы",
+        "en": "Nature & Weather"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "cat",
+      "category": "animals",
+      "emoji": "🐱",
+      "image_url": "images/animals/cat.jpg",
+      "sound_effect_url": "audio/effects/cat.mp3",
+      "translations": {
+        "kk": {
+          "title": "Мысық",
+          "audio_url": "audio/kk/cat.mp3"
+        },
+        "ru": {
+          "title": "Кошка",
+          "audio_url": "audio/ru/cat.mp3"
+        },
+        "en": {
+          "title": "Cat",
+          "audio_url": "audio/en/cat.mp3"
+        }
+      }
+    },
+    {
+      "id": "dog",
+      "category": "animals",
+      "emoji": "🐶",
+      "image_url": "images/animals/dog.jpg",
+      "sound_effect_url": "audio/effects/dog.mp3",
+      "translations": {
+        "kk": {
+          "title": "Ит",
+          "audio_url": "audio/kk/dog.mp3"
+        },
+        "ru": {
+          "title": "Собака",
+          "audio_url": "audio/ru/dog.mp3"
+        },
+        "en": {
+          "title": "Dog",
+          "audio_url": "audio/en/dog.mp3"
+        }
+      }
+    },
+    {
+      "id": "cow",
+      "category": "animals",
+      "emoji": "🐄",
+      "image_url": "images/animals/cow.jpg",
+      "sound_effect_url": "audio/effects/cow.mp3",
+      "translations": {
+        "kk": {
+          "title": "Сиыр",
+          "audio_url": "audio/kk/cow.mp3"
+        },
+        "ru": {
+          "title": "Корова",
+          "audio_url": "audio/ru/cow.mp3"
+        },
+        "en": {
+          "title": "Cow",
+          "audio_url": "audio/en/cow.mp3"
+        }
+      }
+    },
+    {
+      "id": "horse",
+      "category": "animals",
+      "emoji": "🐴",
+      "image_url": "images/animals/horse.jpg",
+      "sound_effect_url": "audio/effects/horse.mp3",
+      "translations": {
+        "kk": {
+          "title": "Жылқы",
+          "audio_url": "audio/kk/horse.mp3"
+        },
+        "ru": {
+          "title": "Лошадь",
+          "audio_url": "audio/ru/horse.mp3"
+        },
+        "en": {
+          "title": "Horse",
+          "audio_url": "audio/en/horse.mp3"
+        }
+      }
+    },
+    {
+      "id": "sheep",
+      "category": "animals",
+      "emoji": "🐑",
+      "image_url": "images/animals/sheep.jpg",
+      "sound_effect_url": "audio/effects/sheep.mp3",
+      "translations": {
+        "kk": {
+          "title": "Қой",
+          "audio_url": "audio/kk/sheep.mp3"
+        },
+        "ru": {
+          "title": "Овца",
+          "audio_url": "audio/ru/sheep.mp3"
+        },
+        "en": {
+          "title": "Sheep",
+          "audio_url": "audio/en/sheep.mp3"
+        }
+      }
+    },
+    {
+      "id": "camel",
+      "category": "animals",
+      "emoji": "🐫",
+      "image_url": "images/animals/camel.jpg",
+      "sound_effect_url": "audio/effects/camel.mp3",
+      "translations": {
+        "kk": {
+          "title": "Түйе",
+          "audio_url": "audio/kk/camel.mp3"
+        },
+        "ru": {
+          "title": "Верблюд",
+          "audio_url": "audio/ru/camel.mp3"
+        },
+        "en": {
+          "title": "Camel",
+          "audio_url": "audio/en/camel.mp3"
+        }
+      }
+    },
+    {
+      "id": "chicken",
+      "category": "animals",
+      "emoji": "🐔",
+      "image_url": "images/animals/chicken.jpg",
+      "sound_effect_url": "audio/effects/chicken.mp3",
+      "translations": {
+        "kk": {
+          "title": "Тауық",
+          "audio_url": "audio/kk/chicken.mp3"
+        },
+        "ru": {
+          "title": "Курица",
+          "audio_url": "audio/ru/chicken.mp3"
+        },
+        "en": {
+          "title": "Chicken",
+          "audio_url": "audio/en/chicken.mp3"
+        }
+      }
+    },
+    {
+      "id": "bear",
+      "category": "animals",
+      "emoji": "🐻",
+      "image_url": "images/animals/bear.jpg",
+      "sound_effect_url": "audio/effects/bear.mp3",
+      "translations": {
+        "kk": {
+          "title": "Аю",
+          "audio_url": "audio/kk/bear.mp3"
+        },
+        "ru": {
+          "title": "Медведь",
+          "audio_url": "audio/ru/bear.mp3"
+        },
+        "en": {
+          "title": "Bear",
+          "audio_url": "audio/en/bear.mp3"
+        }
+      }
+    },
+    {
+      "id": "fox",
+      "category": "animals",
+      "emoji": "🦊",
+      "image_url": "images/animals/fox.jpg",
+      "sound_effect_url": "audio/effects/fox.mp3",
+      "translations": {
+        "kk": {
+          "title": "Түлкі",
+          "audio_url": "audio/kk/fox.mp3"
+        },
+        "ru": {
+          "title": "Лиса",
+          "audio_url": "audio/ru/fox.mp3"
+        },
+        "en": {
+          "title": "Fox",
+          "audio_url": "audio/en/fox.mp3"
+        }
+      }
+    },
+    {
+      "id": "rabbit",
+      "category": "animals",
+      "emoji": "🐰",
+      "image_url": "images/animals/rabbit.jpg",
+      "sound_effect_url": "audio/effects/rabbit.mp3",
+      "translations": {
+        "kk": {
+          "title": "Қоян",
+          "audio_url": "audio/kk/rabbit.mp3"
+        },
+        "ru": {
+          "title": "Заяц",
+          "audio_url": "audio/ru/rabbit.mp3"
+        },
+        "en": {
+          "title": "Rabbit",
+          "audio_url": "audio/en/rabbit.mp3"
+        }
+      }
+    },
+    {
+      "id": "apple",
+      "category": "plants",
+      "emoji": "🍎",
+      "image_url": "images/plants/apple.jpg",
+      "sound_effect_url": "audio/effects/apple.mp3",
+      "translations": {
+        "kk": {
+          "title": "Алма",
+          "audio_url": "audio/kk/apple.mp3"
+        },
+        "ru": {
+          "title": "Яблоко",
+          "audio_url": "audio/ru/apple.mp3"
+        },
+        "en": {
+          "title": "Apple",
+          "audio_url": "audio/en/apple.mp3"
+        }
+      }
+    },
+    {
+      "id": "pear",
+      "category": "plants",
+      "emoji": "🍐",
+      "image_url": "images/plants/pear.jpg",
+      "sound_effect_url": "audio/effects/pear.mp3",
+      "translations": {
+        "kk": {
+          "title": "Алмұрт",
+          "audio_url": "audio/kk/pear.mp3"
+        },
+        "ru": {
+          "title": "Груша",
+          "audio_url": "audio/ru/pear.mp3"
+        },
+        "en": {
+          "title": "Pear",
+          "audio_url": "audio/en/pear.mp3"
+        }
+      }
+    },
+    {
+      "id": "grapes",
+      "category": "plants",
+      "emoji": "🍇",
+      "image_url": "images/plants/grapes.jpg",
+      "sound_effect_url": "audio/effects/grapes.mp3",
+      "translations": {
+        "kk": {
+          "title": "Жүзім",
+          "audio_url": "audio/kk/grapes.mp3"
+        },
+        "ru": {
+          "title": "Виноград",
+          "audio_url": "audio/ru/grapes.mp3"
+        },
+        "en": {
+          "title": "Grapes",
+          "audio_url": "audio/en/grapes.mp3"
+        }
+      }
+    },
+    {
+      "id": "watermelon",
+      "category": "plants",
+      "emoji": "🍉",
+      "image_url": "images/plants/watermelon.jpg",
+      "sound_effect_url": "audio/effects/watermelon.mp3",
+      "translations": {
+        "kk": {
+          "title": "Қарбыз",
+          "audio_url": "audio/kk/watermelon.mp3"
+        },
+        "ru": {
+          "title": "Арбуз",
+          "audio_url": "audio/ru/watermelon.mp3"
+        },
+        "en": {
+          "title": "Watermelon",
+          "audio_url": "audio/en/watermelon.mp3"
+        }
+      }
+    },
+    {
+      "id": "banana",
+      "category": "plants",
+      "emoji": "🍌",
+      "image_url": "images/plants/banana.jpg",
+      "sound_effect_url": "audio/effects/banana.mp3",
+      "translations": {
+        "kk": {
+          "title": "Банан",
+          "audio_url": "audio/kk/banana.mp3"
+        },
+        "ru": {
+          "title": "Банан",
+          "audio_url": "audio/ru/banana.mp3"
+        },
+        "en": {
+          "title": "Banana",
+          "audio_url": "audio/en/banana.mp3"
+        }
+      }
+    },
+    {
+      "id": "carrot",
+      "category": "plants",
+      "emoji": "🥕",
+      "image_url": "images/plants/carrot.jpg",
+      "sound_effect_url": "audio/effects/carrot.mp3",
+      "translations": {
+        "kk": {
+          "title": "Сәбіз",
+          "audio_url": "audio/kk/carrot.mp3"
+        },
+        "ru": {
+          "title": "Морковь",
+          "audio_url": "audio/ru/carrot.mp3"
+        },
+        "en": {
+          "title": "Carrot",
+          "audio_url": "audio/en/carrot.mp3"
+        }
+      }
+    },
+    {
+      "id": "tomato",
+      "category": "plants",
+      "emoji": "🍅",
+      "image_url": "images/plants/tomato.jpg",
+      "sound_effect_url": "audio/effects/tomato.mp3",
+      "translations": {
+        "kk": {
+          "title": "Қызанақ",
+          "audio_url": "audio/kk/tomato.mp3"
+        },
+        "ru": {
+          "title": "Помидор",
+          "audio_url": "audio/ru/tomato.mp3"
+        },
+        "en": {
+          "title": "Tomato",
+          "audio_url": "audio/en/tomato.mp3"
+        }
+      }
+    },
+    {
+      "id": "cucumber",
+      "category": "plants",
+      "emoji": "🥒",
+      "image_url": "images/plants/cucumber.jpg",
+      "sound_effect_url": "audio/effects/cucumber.mp3",
+      "translations": {
+        "kk": {
+          "title": "Қияр",
+          "audio_url": "audio/kk/cucumber.mp3"
+        },
+        "ru": {
+          "title": "Огурец",
+          "audio_url": "audio/ru/cucumber.mp3"
+        },
+        "en": {
+          "title": "Cucumber",
+          "audio_url": "audio/en/cucumber.mp3"
+        }
+      }
+    },
+    {
+      "id": "tree",
+      "category": "plants",
+      "emoji": "🌳",
+      "image_url": "images/plants/tree.jpg",
+      "sound_effect_url": "audio/effects/tree.mp3",
+      "translations": {
+        "kk": {
+          "title": "Ағаш",
+          "audio_url": "audio/kk/tree.mp3"
+        },
+        "ru": {
+          "title": "Дерево",
+          "audio_url": "audio/ru/tree.mp3"
+        },
+        "en": {
+          "title": "Tree",
+          "audio_url": "audio/en/tree.mp3"
+        }
+      }
+    },
+    {
+      "id": "flower",
+      "category": "plants",
+      "emoji": "🌷",
+      "image_url": "images/plants/flower.jpg",
+      "sound_effect_url": "audio/effects/flower.mp3",
+      "translations": {
+        "kk": {
+          "title": "Гүл",
+          "audio_url": "audio/kk/flower.mp3"
+        },
+        "ru": {
+          "title": "Цветок",
+          "audio_url": "audio/ru/flower.mp3"
+        },
+        "en": {
+          "title": "Flower",
+          "audio_url": "audio/en/flower.mp3"
+        }
+      }
+    },
+    {
+      "id": "car",
+      "category": "transport",
+      "emoji": "🚗",
+      "image_url": "images/transport/car.jpg",
+      "sound_effect_url": "audio/effects/car.mp3",
+      "translations": {
+        "kk": {
+          "title": "Көлік",
+          "audio_url": "audio/kk/car.mp3"
+        },
+        "ru": {
+          "title": "Машина",
+          "audio_url": "audio/ru/car.mp3"
+        },
+        "en": {
+          "title": "Car",
+          "audio_url": "audio/en/car.mp3"
+        }
+      }
+    },
+    {
+      "id": "bus",
+      "category": "transport",
+      "emoji": "🚌",
+      "image_url": "images/transport/bus.jpg",
+      "sound_effect_url": "audio/effects/bus.mp3",
+      "translations": {
+        "kk": {
+          "title": "Автобус",
+          "audio_url": "audio/kk/bus.mp3"
+        },
+        "ru": {
+          "title": "Автобус",
+          "audio_url": "audio/ru/bus.mp3"
+        },
+        "en": {
+          "title": "Bus",
+          "audio_url": "audio/en/bus.mp3"
+        }
+      }
+    },
+    {
+      "id": "train",
+      "category": "transport",
+      "emoji": "🚂",
+      "image_url": "images/transport/train.jpg",
+      "sound_effect_url": "audio/effects/train.mp3",
+      "translations": {
+        "kk": {
+          "title": "Пойыз",
+          "audio_url": "audio/kk/train.mp3"
+        },
+        "ru": {
+          "title": "Поезд",
+          "audio_url": "audio/ru/train.mp3"
+        },
+        "en": {
+          "title": "Train",
+          "audio_url": "audio/en/train.mp3"
+        }
+      }
+    },
+    {
+      "id": "airplane",
+      "category": "transport",
+      "emoji": "✈️",
+      "image_url": "images/transport/airplane.jpg",
+      "sound_effect_url": "audio/effects/airplane.mp3",
+      "translations": {
+        "kk": {
+          "title": "Ұшақ",
+          "audio_url": "audio/kk/airplane.mp3"
+        },
+        "ru": {
+          "title": "Самолёт",
+          "audio_url": "audio/ru/airplane.mp3"
+        },
+        "en": {
+          "title": "Airplane",
+          "audio_url": "audio/en/airplane.mp3"
+        }
+      }
+    },
+    {
+      "id": "ship",
+      "category": "transport",
+      "emoji": "🚢",
+      "image_url": "images/transport/ship.jpg",
+      "sound_effect_url": "audio/effects/ship.mp3",
+      "translations": {
+        "kk": {
+          "title": "Кеме",
+          "audio_url": "audio/kk/ship.mp3"
+        },
+        "ru": {
+          "title": "Корабль",
+          "audio_url": "audio/ru/ship.mp3"
+        },
+        "en": {
+          "title": "Ship",
+          "audio_url": "audio/en/ship.mp3"
+        }
+      }
+    },
+    {
+      "id": "bicycle",
+      "category": "transport",
+      "emoji": "🚲",
+      "image_url": "images/transport/bicycle.jpg",
+      "sound_effect_url": "audio/effects/bicycle.mp3",
+      "translations": {
+        "kk": {
+          "title": "Велосипед",
+          "audio_url": "audio/kk/bicycle.mp3"
+        },
+        "ru": {
+          "title": "Велосипед",
+          "audio_url": "audio/ru/bicycle.mp3"
+        },
+        "en": {
+          "title": "Bicycle",
+          "audio_url": "audio/en/bicycle.mp3"
+        }
+      }
+    },
+    {
+      "id": "truck",
+      "category": "transport",
+      "emoji": "🚚",
+      "image_url": "images/transport/truck.jpg",
+      "sound_effect_url": "audio/effects/truck.mp3",
+      "translations": {
+        "kk": {
+          "title": "Жүк көлігі",
+          "audio_url": "audio/kk/truck.mp3"
+        },
+        "ru": {
+          "title": "Грузовик",
+          "audio_url": "audio/ru/truck.mp3"
+        },
+        "en": {
+          "title": "Truck",
+          "audio_url": "audio/en/truck.mp3"
+        }
+      }
+    },
+    {
+      "id": "helicopter",
+      "category": "transport",
+      "emoji": "🚁",
+      "image_url": "images/transport/helicopter.jpg",
+      "sound_effect_url": "audio/effects/helicopter.mp3",
+      "translations": {
+        "kk": {
+          "title": "Тікұшақ",
+          "audio_url": "audio/kk/helicopter.mp3"
+        },
+        "ru": {
+          "title": "Вертолёт",
+          "audio_url": "audio/ru/helicopter.mp3"
+        },
+        "en": {
+          "title": "Helicopter",
+          "audio_url": "audio/en/helicopter.mp3"
+        }
+      }
+    },
+    {
+      "id": "tractor",
+      "category": "transport",
+      "emoji": "🚜",
+      "image_url": "images/transport/tractor.jpg",
+      "sound_effect_url": "audio/effects/tractor.mp3",
+      "translations": {
+        "kk": {
+          "title": "Трактор",
+          "audio_url": "audio/kk/tractor.mp3"
+        },
+        "ru": {
+          "title": "Трактор",
+          "audio_url": "audio/ru/tractor.mp3"
+        },
+        "en": {
+          "title": "Tractor",
+          "audio_url": "audio/en/tractor.mp3"
+        }
+      }
+    },
+    {
+      "id": "rocket",
+      "category": "transport",
+      "emoji": "🚀",
+      "image_url": "images/transport/rocket.jpg",
+      "sound_effect_url": "audio/effects/rocket.mp3",
+      "translations": {
+        "kk": {
+          "title": "Зымыран",
+          "audio_url": "audio/kk/rocket.mp3"
+        },
+        "ru": {
+          "title": "Ракета",
+          "audio_url": "audio/ru/rocket.mp3"
+        },
+        "en": {
+          "title": "Rocket",
+          "audio_url": "audio/en/rocket.mp3"
+        }
+      }
+    },
+    {
+      "id": "sun",
+      "category": "nature",
+      "emoji": "☀️",
+      "image_url": "images/nature/sun.jpg",
+      "sound_effect_url": "audio/effects/sun.mp3",
+      "translations": {
+        "kk": {
+          "title": "Күн",
+          "audio_url": "audio/kk/sun.mp3"
+        },
+        "ru": {
+          "title": "Солнце",
+          "audio_url": "audio/ru/sun.mp3"
+        },
+        "en": {
+          "title": "Sun",
+          "audio_url": "audio/en/sun.mp3"
+        }
+      }
+    },
+    {
+      "id": "moon",
+      "category": "nature",
+      "emoji": "🌙",
+      "image_url": "images/nature/moon.jpg",
+      "sound_effect_url": "audio/effects/moon.mp3",
+      "translations": {
+        "kk": {
+          "title": "Ай",
+          "audio_url": "audio/kk/moon.mp3"
+        },
+        "ru": {
+          "title": "Луна",
+          "audio_url": "audio/ru/moon.mp3"
+        },
+        "en": {
+          "title": "Moon",
+          "audio_url": "audio/en/moon.mp3"
+        }
+      }
+    },
+    {
+      "id": "star",
+      "category": "nature",
+      "emoji": "⭐",
+      "image_url": "images/nature/star.jpg",
+      "sound_effect_url": "audio/effects/star.mp3",
+      "translations": {
+        "kk": {
+          "title": "Жұлдыз",
+          "audio_url": "audio/kk/star.mp3"
+        },
+        "ru": {
+          "title": "Звезда",
+          "audio_url": "audio/ru/star.mp3"
+        },
+        "en": {
+          "title": "Star",
+          "audio_url": "audio/en/star.mp3"
+        }
+      }
+    },
+    {
+      "id": "cloud",
+      "category": "nature",
+      "emoji": "☁️",
+      "image_url": "images/nature/cloud.jpg",
+      "sound_effect_url": "audio/effects/cloud.mp3",
+      "translations": {
+        "kk": {
+          "title": "Бұлт",
+          "audio_url": "audio/kk/cloud.mp3"
+        },
+        "ru": {
+          "title": "Облако",
+          "audio_url": "audio/ru/cloud.mp3"
+        },
+        "en": {
+          "title": "Cloud",
+          "audio_url": "audio/en/cloud.mp3"
+        }
+      }
+    },
+    {
+      "id": "rain",
+      "category": "nature",
+      "emoji": "🌧️",
+      "image_url": "images/nature/rain.jpg",
+      "sound_effect_url": "audio/effects/rain.mp3",
+      "translations": {
+        "kk": {
+          "title": "Жаңбыр",
+          "audio_url": "audio/kk/rain.mp3"
+        },
+        "ru": {
+          "title": "Дождь",
+          "audio_url": "audio/ru/rain.mp3"
+        },
+        "en": {
+          "title": "Rain",
+          "audio_url": "audio/en/rain.mp3"
+        }
+      }
+    },
+    {
+      "id": "snow",
+      "category": "nature",
+      "emoji": "❄️",
+      "image_url": "images/nature/snow.jpg",
+      "sound_effect_url": "audio/effects/snow.mp3",
+      "translations": {
+        "kk": {
+          "title": "Қар",
+          "audio_url": "audio/kk/snow.mp3"
+        },
+        "ru": {
+          "title": "Снег",
+          "audio_url": "audio/ru/snow.mp3"
+        },
+        "en": {
+          "title": "Snow",
+          "audio_url": "audio/en/snow.mp3"
+        }
+      }
+    },
+    {
+      "id": "rainbow",
+      "category": "nature",
+      "emoji": "🌈",
+      "image_url": "images/nature/rainbow.jpg",
+      "sound_effect_url": "audio/effects/rainbow.mp3",
+      "translations": {
+        "kk": {
+          "title": "Кемпірқосақ",
+          "audio_url": "audio/kk/rainbow.mp3"
+        },
+        "ru": {
+          "title": "Радуга",
+          "audio_url": "audio/ru/rainbow.mp3"
+        },
+        "en": {
+          "title": "Rainbow",
+          "audio_url": "audio/en/rainbow.mp3"
+        }
+      }
+    },
+    {
+      "id": "mountain",
+      "category": "nature",
+      "emoji": "⛰️",
+      "image_url": "images/nature/mountain.jpg",
+      "sound_effect_url": "audio/effects/mountain.mp3",
+      "translations": {
+        "kk": {
+          "title": "Тау",
+          "audio_url": "audio/kk/mountain.mp3"
+        },
+        "ru": {
+          "title": "Гора",
+          "audio_url": "audio/ru/mountain.mp3"
+        },
+        "en": {
+          "title": "Mountain",
+          "audio_url": "audio/en/mountain.mp3"
+        }
+      }
+    },
+    {
+      "id": "sea",
+      "category": "nature",
+      "emoji": "🌊",
+      "image_url": "images/nature/sea.jpg",
+      "sound_effect_url": "audio/effects/sea.mp3",
+      "translations": {
+        "kk": {
+          "title": "Теңіз",
+          "audio_url": "audio/kk/sea.mp3"
+        },
+        "ru": {
+          "title": "Море",
+          "audio_url": "audio/ru/sea.mp3"
+        },
+        "en": {
+          "title": "Sea",
+          "audio_url": "audio/en/sea.mp3"
+        }
+      }
+    },
+    {
+      "id": "lightning",
+      "category": "nature",
+      "emoji": "⚡",
+      "image_url": "images/nature/lightning.jpg",
+      "sound_effect_url": "audio/effects/lightning.mp3",
+      "translations": {
+        "kk": {
+          "title": "Найзағай",
+          "audio_url": "audio/kk/lightning.mp3"
+        },
+        "ru": {
+          "title": "Молния",
+          "audio_url": "audio/ru/lightning.mp3"
+        },
+        "en": {
+          "title": "Lightning",
+          "audio_url": "audio/en/lightning.mp3"
+        }
+      }
+    }
+  ]
+}
