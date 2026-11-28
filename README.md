@@ -40,7 +40,7 @@ public/audio/effects/<id>.mp3          звук объекта (мяу, гудо
 Сгенерировать реалистичные фото через OpenRouter (нужен ключ в Network secrets для `openrouter.ai`):
 
 ```bash
-node scripts/gen-images.mjs
+npm run gen:images
 ```
 
 Для фото лучше брать объект на чистом светлом фоне, квадрат примерно 1024×1024.
