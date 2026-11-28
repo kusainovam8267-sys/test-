@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
-import { QUIZ } from '../i18n';
-import { sayAll, stop } from '../speech';
+import { QUIZ, audioPath } from '../i18n';
+import { sayAll, sayPhrase, stop } from '../speech';
 import CardImage from './CardImage';
 import HoldButton from './HoldButton';
 import LangSwitch from './LangSwitch';
@@ -40,7 +40,8 @@ export default function Quiz({ cards, title, settings, t, onExit }) {
   const ask = useCallback(() => {
     if (!round) return;
     const w = round.target.translations[lang].title;
-    sayAll([{ text: QUIZ[lang].ask(w), lang }]);
+    const parts = QUIZ[lang].parts(round.target.id).map((n) => audioPath(lang, n));
+    sayPhrase(parts, QUIZ[lang].ask(w), lang);
   }, [round, lang]);
 
   useEffect(() => {
@@ -52,8 +53,9 @@ export default function Quiz({ cards, title, settings, t, onExit }) {
     if (c.id === round.target.id) {
       setWin(true);
       const p = QUIZ[lang].praise;
+      const k = Math.floor(Math.random() * p.length);
       sayAll([
-        { text: p[Math.floor(Math.random() * p.length)], lang },
+        { text: p[k], lang, url: audioPath(lang, `phrases/praise-${k + 1}`) },
         { text: c.translations[lang].title, lang, url: c.translations[lang].audio_url },
       ]).then(() => setTimeout(() => newRound(c.id), 700));
     } else {

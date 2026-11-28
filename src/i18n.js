@@ -92,9 +92,23 @@ export const UI = {
   },
 };
 
-// Фразы игры «Найди»
+// Фразы игры «Найди».
+// parts — из каких записанных файлов (public/audio/<lang>/…mp3) собирается вопрос.
 export const QUIZ = {
-  ru: { ask: (w) => `Где ${w.toLowerCase()}?`, praise: ['Молодец!', 'Умница!', 'Правильно!'] },
-  kk: { ask: (w) => `${w} қайда?`, praise: ['Жарайсың!', 'Керемет!', 'Дұрыс!'] },
-  en: { ask: (w) => `Where is the ${w.toLowerCase()}?`, praise: ['Well done!', 'Great job!', 'Yes!'] },
+  ru: {
+    ask: (w) => `Где ${w.toLowerCase()}?`,
+    parts: (id) => ['phrases/where', id],
+    praise: ['Молодец!', 'Умница!', 'Правильно!'],
+  },
+  kk: {
+    ask: (w) => `${w} қайда?`,
+    parts: (id) => [id, 'phrases/qayda'],
+    praise: ['Жарайсың!', 'Керемет!', 'Дұрыс!'],
+  },
+  en: {
+    ask: (w) => `Where is the ${w.toLowerCase()}?`,
+    parts: (id) => ['phrases/where-is-the', id],
+    praise: ['Well done!', 'Great job!', 'Yes!'],
+  },
 };
+export const audioPath = (lang, name) => `audio/${lang}/${name}.mp3`;

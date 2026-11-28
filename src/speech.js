@@ -117,3 +117,32 @@ export async function playEffect(url) {
 }
 
 export const isMissing = (url) => missing.has(asset(url));
+
+const known = new Map(); // url -> Promise<boolean>
+/** Есть ли аудиофайл (dev-сервер на любой путь отдаёт index.html, поэтому смотрим тип). */
+export function exists(path) {
+  const url = asset(path);
+  if (!url || missing.has(url)) return Promise.resolve(false);
+  if (!known.has(url)) {
+    known.set(
+      url,
+      fetch(url, { method: 'HEAD' })
+        .then((r) => r.ok && (r.headers.get('content-type') || '').startsWith('audio'))
+        .catch(() => false),
+    );
+  }
+  return known.get(url);
+}
+
+/**
+ * Фраза из записанных кусков (например «мысық» + «қайда»).
+ * Если хоть одного файла нет — вся фраза синтезом речи, чтобы не было «полуфразы».
+ */
+export async function sayPhrase(paths, text, lang) {
+  stop();
+  const my = token;
+  const ok = (await Promise.all(paths.map(exists))).every(Boolean);
+  if (my !== token) return false;
+  if (!ok) return sayAll([{ text, lang }]);
+  return sayAll(paths.map((p) => ({ text, lang, url: p })), 60);
+}

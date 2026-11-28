@@ -30,8 +30,12 @@ public/images/<категория>/<id>.jpg     например public/images/a
 public/audio/kk/<id>.mp3               казахская озвучка
 public/audio/ru/<id>.mp3
 public/audio/en/<id>.mp3
+public/audio/<lang>/phrases/…          фразы игры «Найди» (қайда?, похвала)
 public/audio/effects/<id>.mp3          звук объекта (мяу, гудок) — появится кнопка 🎵
 ```
+
+Список того, что записать, и требования к файлам — в [docs/ZAPIS.md](docs/ZAPIS.md).
+Проверить, каких файлов не хватает: `node scripts/media.mjs status`.
 
 Для фото лучше брать объект на чистом светлом фоне, квадрат примерно 1024×1024.
 

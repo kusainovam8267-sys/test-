@@ -1,11 +1,9 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { LANGS } from '../i18n';
-import { asset, playEffect, sayAll, stop } from '../speech';
+import { exists, playEffect, sayAll, stop } from '../speech';
 import CardImage from './CardImage';
 import HoldButton from './HoldButton';
 import LangSwitch from './LangSwitch';
-
-const effectExists = new Map(); // url -> boolean
 
 export default function Cards({ cards, title, settings, t, onExit, onSeen, onToggleFav, emptyText }) {
   const [idx, setIdx] = useState(0);
@@ -51,17 +49,9 @@ export default function Cards({ cards, title, settings, t, onExit, onSeen, onTog
   // Есть ли у карточки «звук объекта»
   useEffect(() => {
     if (!card) return;
-    const url = asset(card.sound_effect_url);
-    if (effectExists.has(url)) return setHasEffect(effectExists.get(url));
     setHasEffect(false);
     let alive = true;
-    fetch(url, { method: 'HEAD' })
-      .then((r) => r.ok && (r.headers.get('content-type') || '').startsWith('audio'))
-      .catch(() => false)
-      .then((ok) => {
-        effectExists.set(url, ok);
-        if (alive) setHasEffect(ok);
-      });
+    exists(card.sound_effect_url).then((ok) => alive && setHasEffect(ok));
     return () => {
       alive = false;
     };
